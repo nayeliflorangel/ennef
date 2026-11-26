@@ -50,6 +50,7 @@
     .fuimono-preview img{display:block;width:min(100%,286px);height:auto;align-self:flex-start;border-radius:14px 14px 0 0}
     .fuimono-link{display:inline-flex;align-items:center;gap:10px;margin-top:20px;color:var(--purple);font-weight:700}
     @media(max-width:700px){.work.fuimono{grid-template-columns:1fr}.fuimono-preview{height:250px}}
+    .nav-end{display:flex;align-items:center;gap:10px}.lang{display:inline-flex;padding:3px;border:1px solid var(--line);border-radius:999px;background:#fff}.lang button{min-width:38px;height:32px;padding:0 10px;border:0;border-radius:999px;background:none;color:var(--muted);font-size:.8rem;font-weight:800;letter-spacing:.04em;cursor:pointer;transition:.2s}.lang button[aria-pressed="true"]{background:var(--purple);color:#fff}.lang button:not([aria-pressed="true"]):hover{color:var(--purple)}
       .contact .links a{display:inline-flex;align-items:center;gap:12px;width:fit-content}.contact .links svg{width:22px;height:22px;flex:0 0 22px}
   </style>
 </head>
@@ -57,8 +58,11 @@
   <header class="nav">
     <a class="brand" href="#inicio" aria-label="Ennef, inicio">ennef<span>.</span></a>
     <nav class="navlinks" aria-label="Navegación principal"><a href="#servicios">Servicios</a><a href="#productos">Productos</a><a href="#portafolio">Portafolio</a><a href="#precios">Precios</a><a href="#proceso">Proceso</a></nav>
-    <a class="btn btn-primary" href="#contacto">Cotizar proyecto</a>
-    <button class="mobile-toggle" aria-label="Abrir menú" onclick="document.querySelector('.navlinks').style.display=document.querySelector('.navlinks').style.display==='flex'?'none':'flex'">☰</button>
+    <div class="nav-end">
+      <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+      <a class="btn btn-primary" href="#contacto">Cotizar proyecto</a>
+      <button class="mobile-toggle" aria-label="Abrir menú" onclick="document.querySelector('.navlinks').style.display=document.querySelector('.navlinks').style.display==='flex'?'none':'flex'">☰</button>
+    </div>
   </header>
 
   <main>
@@ -153,12 +157,124 @@
 
     <section class="contact" id="contacto"><div class="wrap contact-box">
       <div class="contact-copy"><span class="eyebrow" style="color:#c69cff">Hablemos</span><h2>Tu próxima gran idea empieza aquí.</h2><p>Cuéntanos qué necesitas y te respondemos con una propuesta clara en menos de 24 horas.</p><div class="links"><a href="https://wa.me/18297471943" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-4.9a8.5 8.5 0 1 1 15.9-4.1Z"/><path d="m8 7 1.5 3-1 1c1 2 2.5 3.5 4.5 4.5l1-1 3 1.5c-.5 2-2 2-3.5 1.5-3.5-1.3-6.2-4-7.5-7.5C5.5 8 6 7 8 7Z" transform="translate(1 0) scale(.9)"/></svg><span>WhatsApp</span></a><a href="https://www.instagram.com/ennef.rd/" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram @ennef.rd</span></a><a href="mailto:ennefrd@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg><span>ennefrd@gmail.com</span></a></div></div>
-      <form class="form" onsubmit="sendQuote(event)"><div class="field"><label for="name">Nombre</label><input id="name" name="name" maxlength="100" required placeholder="Tu nombre"></div><div class="field"><label for="business">Negocio</label><input id="business" name="business" maxlength="160" placeholder="Nombre del negocio"></div><div class="field full"><label for="email">Tu correo</label><input id="email" name="email" type="email" maxlength="254" autocomplete="email" required></div><div class="field full"><label for="service">¿Qué necesitas?</label><select id="service" name="service" required><option value="">Selecciona un servicio</option><option>Página web</option><option>Sistema o aplicación</option><option>Automatización</option><option>Branding y diseño</option><option>Soporte tecnológico</option><option>Otro</option></select></div><div class="field full"><label for="message">Háblanos del proyecto</label><textarea id="message" name="message" maxlength="4000" rows="4" placeholder="Quiero una página para..."></textarea></div><button class="btn btn-primary" type="submit">Solicitar cotización</button><span class="note" role="status">Te responderemos al correo que indiques.</span></form>
+      <form class="form" onsubmit="sendQuote(event)"><div class="field"><label for="name">Nombre</label><input id="name" name="name" maxlength="100" required placeholder="Tu nombre"></div><div class="field"><label for="business">Negocio</label><input id="business" name="business" maxlength="160" placeholder="Nombre del negocio"></div><div class="field full"><label for="email">Tu correo</label><input id="email" name="email" type="email" maxlength="254" autocomplete="email" required></div><div class="field full"><label for="service">¿Qué necesitas?</label><select id="service" name="service" required><option value="">Selecciona un servicio</option><option value="Página web">Página web</option><option value="Sistema o aplicación">Sistema o aplicación</option><option value="Automatización">Automatización</option><option value="Branding y diseño">Branding y diseño</option><option value="Soporte tecnológico">Soporte tecnológico</option><option value="Otro">Otro</option></select></div><div class="field full"><label for="message">Háblanos del proyecto</label><textarea id="message" name="message" maxlength="4000" rows="4" placeholder="Quiero una página para..."></textarea></div><button class="btn btn-primary" type="submit">Solicitar cotización</button><span class="note" role="status">Te responderemos al correo que indiques.</span></form>
     </div></section>
   </main>
 
   <footer><div class="wrap footer"><a class="brand" href="#inicio">ennef<span>.</span></a><span>© 2026 Ennef · Santo Domingo, RD</span><a href="mailto:ennefrd@gmail.com">Contacto</a><a href="privacidad.html">Privacidad</a></div></footer>
   <script>
+    // ---- Idioma (ES / EN) ----
+    const EN = {
+      'Servicios':'Services','Productos':'Products','Portafolio':'Portfolio','Precios':'Pricing','Proceso':'Process','Cotizar proyecto':'Get a quote',
+      'Ennef, inicio':'Ennef, home','Navegación principal':'Main navigation','Abrir menú':'Open menu',
+      'Tecnología hecha en RD':'Technology made in the DR','Tu negocio, pero':'Your business, but','más inteligente.':'smarter.',
+      'Diseñamos páginas web, sistemas y automatizaciones que te ayudan a vender, organizarte y crecer sin complicarte la vida.':'We design websites, systems and automations that help you sell, stay organized and grow without the headaches.',
+      'Cuéntanos tu idea':'Tell us your idea','Ver servicios':'See services','Soluciones claras para negocios reales.':'Clear solutions for real businesses.',
+      'Equipo creativo trabajando en conjunto':'Creative team working together','Equipo joven colaborando alrededor de una laptop':'Young team collaborating around a laptop',
+      'Ideas + tecnología':'Ideas + technology','Automatización':'Automation','12 h ahorradas':'12 hours saved','esta semana':'this week',
+      'Tiempo de respuesta':'Response time','Áreas de servicio':'Service areas','Soluciones a medida':'Custom solutions','RD':'DR','Equipo local':'Local team',
+      'Emprendedora trabajando desde una oficina luminosa':'Entrepreneur working in a bright office','Tu negocio merece verse profesional.':'Your business deserves to look professional.',
+      'Tecnología con trato humano.':'Technology with a human touch.','Escuchamos tu idea, hablamos claro y construimos una solución que se adapte a ti.':'We listen to your idea, speak plainly and build a solution that fits you.',
+      'Equipo diverso colaborando en una reunión de trabajo':'Diverse team collaborating in a work meeting','Creamos contigo.':'We build it with you.',
+      'Lo que hacemos':'What we do','Tecnología que trabaja a favor de tu negocio.':'Technology that works for your business.',
+      'Un solo equipo para crear tu presencia digital, automatizar tareas y organizar tu operación.':'One team to build your digital presence, automate tasks and organize your operations.',
+      'Desarrollo web':'Web development','Landing pages, páginas empresariales, tiendas online, portafolios y paneles administrativos.':'Landing pages, business websites, online stores, portfolios and admin dashboards.',
+      'Automatización e IA':'Automation & AI','WhatsApp, Instagram, correos, reservas y formularios conectados a tu flujo.':'WhatsApp, Instagram, email, bookings and forms connected to your workflow.',
+      'Aplicaciones':'Apps','MVPs, aplicaciones para negocios, publicación y mantenimiento mensual.':'MVPs, business apps, app store publishing and monthly maintenance.',
+      'Sistemas empresariales':'Business systems','Inventario, POS, citas, sistema de turnos, clientes, reservas y herramientas internas adaptadas a tu operación.':'Inventory, POS, appointments, queue systems, customers, bookings and internal tools tailored to your operation.',
+      'Branding y diseño':'Branding & design','Identidad visual, catálogos, menús, presentaciones y piezas para redes.':'Visual identity, catalogs, menus, presentations and social media content.',
+      'Soporte y marketing':'Support & marketing','Mantenimiento web, configuración técnica, redes sociales y presencia digital.':'Website maintenance, technical setup, social media and digital presence.',
+      'Productos Ennef':'Ennef products','Menos caos. Más control.':'Less chaos. More control.','Herramientas listas para que tu negocio opere mejor desde cualquier dispositivo.':'Ready-made tools to help your business run better from any device.',
+      'Tu inventario, siempre al día.':'Your inventory, always up to date.','Controla productos, existencias y alertas desde el celular, tablet o computadora.':'Manage products, stock and alerts from your phone, tablet or computer.',
+      'Stock en tiempo real':'Real-time stock','Alertas de inventario bajo':'Low-stock alerts','Reportes y dashboard':'Reports & dashboard','Multiusuario':'Multi-user',
+      'Gel constructor':'Builder gel','Esmalte nude':'Nude polish','Base rubber':'Rubber base','24 unidades':'24 units','16 unidades':'16 units','32 unidades':'32 units',
+      'A tu medida':'Custom-built','Un sistema que sigue tu forma de trabajar.':'A system that follows the way you work.',
+      'Creamos paneles, automatizaciones y herramientas basadas en el flujo real de tu negocio.':'We build dashboards, automations and tools based on how your business actually runs.',
+      'Paneles administrativos':'Admin dashboards','Formularios inteligentes':'Smart forms','Automatizaciones internas':'Internal automations','Reportes personalizados':'Custom reports',
+      'Flujos activos':'Active workflows','Reportes automáticos':'Automated reports','Soporte':'Support',
+      'Interfaces reales para operaciones, ventas y marcas digitales.':'Real interfaces for operations, sales and digital brands.',
+      'Una muestra de dashboards, sistemas administrativos, CRM y ecommerce diseñados para verse claros, modernos y listos para vender.':'A sample of dashboards, admin systems, CRMs and ecommerce designed to look clear, modern and ready to sell.',
+      'Ampliar la conversación con Fuimono RD':'Enlarge the conversation with Fuimono RD','Conversación en WhatsApp para consultar las fiestas de hoy con Fuimono RD':'WhatsApp conversation checking today’s parties with Fuimono RD',
+      'Bot de WhatsApp para Fuimono RD':'WhatsApp bot for Fuimono RD',
+      'Desarrollé este bot para que la comunidad de Fuimono RD pueda consultar qué hay para hoy. Al elegir una categoría en WhatsApp, recibe los eventos del día con su horario, lugar y enlace a la agenda.':'I built this bot so the Fuimono RD community can check what’s on today. After picking a category in WhatsApp, they get the day’s events with time, venue and a link to the calendar.',
+      'Agenda de eventos':'Event calendar','Ver conversación completa':'See the full conversation',
+      'Dashboard de operaciones con pedidos, cobros y rutas de despacho':'Operations dashboard with orders, payments and delivery routes','Operaciones':'Operations','Panel de pedidos y despacho':'Orders & dispatch dashboard',
+      'Dashboard para controlar pedidos, bodegas, cuentas por cobrar, facturas y rutas de entrega desde una sola vista.':'A dashboard to manage orders, warehouses, receivables, invoices and delivery routes from a single view.',
+      'Pedidos':'Orders','Bodegas':'Warehouses','Rutas':'Routes',
+      'Pantalla de caja del sistema Ennef Stock':'Checkout screen of the Ennef Stock system','Inventario':'Inventory',
+      'Sistema de inventario y punto de venta con caja, recibos, cobros, ventas, clientes, gastos e historial.':'Inventory and point-of-sale system with cash register, receipts, payments, sales, customers, expenses and history.','Caja':'Cash register',
+      'Dashboard de CoreCRM para clientes, ventas y automatizaciones':'CoreCRM dashboard for customers, sales and automations',
+      'Panel comercial con clientes, leads, facturas, cobros pendientes, automatizaciones y métricas de conversión.':'Sales dashboard with customers, leads, invoices, pending payments, automations and conversion metrics.','Facturas':'Invoices','IA local':'Local AI',
+      'Panel administrativo de CondoCore para complejos y unidades':'CondoCore admin panel for complexes and units','Administración':'Property management',
+      'Sistema para complejos residenciales con unidades, reservas, cargos, tareas, ocupación y balance por cobrar.':'System for residential complexes with units, bookings, charges, tasks, occupancy and outstanding balances.',
+      'Complejos':'Complexes','Reservas':'Bookings','Cobros':'Payments',
+      'Landing ecommerce beauty con estética premium rosada':'Beauty ecommerce landing page with a premium pink look',
+      'Landing de belleza con estética premium, hero editorial, navegación de tienda y llamados de compra claros.':'Beauty landing page with a premium look, editorial hero, store navigation and clear calls to buy.','Tienda':'Store',
+      'Sección de categorías de una tienda de belleza':'Category section of a beauty store','Catálogo':'Catalog','Categorías visuales':'Visual categories',
+      'Diseño de secciones comerciales para skincare, maquillaje y colecciones con fotografía de alto impacto.':'Shop sections for skincare, makeup and collections with high-impact photography.','Marca':'Brand',
+      'Así trabajamos':'How we work','De la idea al lanzamiento, sin misterio.':'From idea to launch, no mystery.',
+      'Tú sabes qué necesita tu negocio. Nosotros lo aterrizamos, lo construimos y te acompañamos.':'You know what your business needs. We shape it, build it and stay by your side.',
+      'Conversamos':'We talk','Día 1':'Day 1','Entendemos el problema, la meta y las prioridades.':'We understand the problem, the goal and the priorities.',
+      'Proponemos':'We propose','1–2 días':'1–2 days','Recibes alcance, tiempo y precio de forma clara.':'You get a clear scope, timeline and price.',
+      'Construimos':'We build','Semana 1–4':'Weeks 1–4','Diseñamos y desarrollamos con revisiones por etapa.':'We design and develop with reviews at every stage.',
+      'Lanzamos':'We launch','Acompañamiento':'Ongoing support','Entregamos, capacitamos y seguimos disponibles.':'We deliver, train your team and stay available.',
+      'Precios de referencia':'Reference pricing','Empieza con lo que tu negocio necesita hoy.':'Start with what your business needs today.',
+      'Cada proyecto se ajusta a su alcance. Estos precios te ayudan a comenzar con una idea clara.':'Every project is priced by scope. These prices give you a clear starting point.',
+      'Desde RD$10,000':'From RD$10,000','Desde RD$20,000':'From RD$20,000','Para presentar y vender un servicio.':'To present and sell a service.',
+      'Diseño personalizado':'Custom design','Adaptada a celulares':'Mobile-friendly','Formulario o WhatsApp':'Form or WhatsApp','Me interesa':'I’m interested',
+      'Más solicitado':'Most popular','Web empresarial':'Business website','Una presencia digital completa.':'A complete digital presence.',
+      'Varias secciones':'Multiple sections','Dominio y hosting':'Domain & hosting','SEO inicial':'Basic SEO','Cotizar ahora':'Get a quote now',
+      'Sistema personalizado':'Custom system','Cotización':'Custom quote','Para digitalizar tu operación.':'To digitize your operation.',
+      'Flujo a tu medida':'Workflow built around you','Panel administrativo':'Admin dashboard','Capacitación y soporte':'Training & support','Hablar del proyecto':'Discuss the project',
+      'Ver catálogo rápido de servicios':'See quick service catalog','Portafolio profesional':'Professional portfolio','Tienda online':'Online store',
+      'Sistema de turnos':'Queue system','Diseño y soporte':'Design & support','Identidad visual':'Visual identity','Catálogo digital':'Digital catalog',
+      'Mantenimiento web':'Website maintenance','RD$3,000/mes':'RD$3,000/mo',
+      'Hablemos':'Let’s talk','Tu próxima gran idea empieza aquí.':'Your next big idea starts here.',
+      'Cuéntanos qué necesitas y te respondemos con una propuesta clara en menos de 24 horas.':'Tell us what you need and we’ll reply with a clear proposal in under 24 hours.',
+      'Nombre':'Name','Tu nombre':'Your name','Negocio':'Business','Nombre del negocio':'Business name','Tu correo':'Your email',
+      '¿Qué necesitas?':'What do you need?','Selecciona un servicio':'Select a service','Página web':'Website','Sistema o aplicación':'System or app',
+      'Soporte tecnológico':'Tech support','Otro':'Other','Háblanos del proyecto':'Tell us about the project','Quiero una página para...':'I want a website for...',
+      'Solicitar cotización':'Request a quote','Te responderemos al correo que indiques.':'We’ll reply to the email you provide.',
+      '© 2026 Ennef · Santo Domingo, RD':'© 2026 Ennef · Santo Domingo, DR','Contacto':'Contact','Privacidad':'Privacy',
+      // mensajes del formulario
+      'Enviando tu solicitud…':'Sending your request…','Solicitud enviada. Te responderemos por correo.':'Request sent. We’ll reply by email.',
+      'No pudimos confirmar el envío. Conservamos tus datos para que puedas volver a intentarlo.':'We couldn’t confirm it was sent. Your details are still here so you can try again.'
+    };
+    const META = {
+      es: { title: document.title, desc: document.querySelector('meta[name="description"]').content },
+      en: { title: 'Ennef — Technology to grow your business', desc: 'Ennef builds websites, systems and automations for businesses in the Dominican Republic.' }
+    };
+    let lang = 'es';
+    const t = s => (lang === 'en' && EN[s]) || s;
+    const textNodes = [];
+    (function collect(node) {
+      for (const child of node.childNodes) {
+        if (child.nodeType === 3 && child.nodeValue.trim()) textNodes.push({ node: child, es: child.nodeValue });
+        else if (child.nodeType === 1 && !/^(SCRIPT|STYLE|SVG)$/i.test(child.nodeName)) collect(child);
+      }
+    })(document.body);
+    const attrNodes = [];
+    document.querySelectorAll('[alt],[placeholder],[aria-label]').forEach(el => {
+      ['alt', 'placeholder', 'aria-label'].forEach(a => { if (el.hasAttribute(a)) attrNodes.push({ el, a, es: el.getAttribute(a) }); });
+    });
+    function setLang(next) {
+      lang = next === 'en' ? 'en' : 'es';
+      textNodes.forEach(({ node, es }) => {
+        const core = es.trim();
+        node.nodeValue = lang === 'en' && EN[core] ? es.replace(core, EN[core]) : es;
+      });
+      attrNodes.forEach(({ el, a, es }) => el.setAttribute(a, t(es)));
+      document.documentElement.lang = lang;
+      document.title = META[lang].title;
+      document.querySelector('meta[name="description"]').content = META[lang].desc;
+      document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+      try { localStorage.setItem('ennef-lang', lang); } catch {}
+    }
+    document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+    const urlLang = new URLSearchParams(location.search).get('lang');
+    let savedLang = null; try { savedLang = localStorage.getItem('ennef-lang'); } catch {}
+    if ((urlLang || savedLang) === 'en') setLang('en');
+
     async function sendQuote(event) {
       event.preventDefault();
       const form = event.currentTarget;
@@ -166,7 +282,7 @@
       const status = form.querySelector('[role="status"]');
       if (button.disabled) return;
       button.disabled = true;
-      status.textContent = 'Enviando tu solicitud…';
+      status.textContent = t('Enviando tu solicitud…');
       try {
         const response = await fetch('https://ennefrd-cotizaciones.vercel.app/api/quote', {
           method: 'POST',
@@ -175,9 +291,9 @@
         });
         if (!response.ok || !(await response.json()).sent) throw new Error();
         form.reset();
-        status.textContent = 'Solicitud enviada. Te responderemos por correo.';
+        status.textContent = t('Solicitud enviada. Te responderemos por correo.');
       } catch {
-        status.textContent = 'No pudimos confirmar el envío. Conservamos tus datos para que puedas volver a intentarlo.';
+        status.textContent = t('No pudimos confirmar el envío. Conservamos tus datos para que puedas volver a intentarlo.');
       } finally {
         button.disabled = false;
       }
