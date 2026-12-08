@@ -351,7 +351,7 @@ function submitForm(e) {
     message: document.getElementById('f-msg').value.trim()
   };
 
-  fetch('https://formsubmit.co/ajax/ventas@ennefrd.com', {
+  fetch('https://formsubmit.co/ajax/ennefrd@gmail.com', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
     body: JSON.stringify({
