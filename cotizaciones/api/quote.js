@@ -26,7 +26,7 @@ module.exports = async function quote(req, res) {
       method: 'POST',
       headers: { Authorization: 'Bearer ' + process.env.RESEND_API_KEY, 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        from: process.env.RESEND_FROM, to: ['ventas@ennefrd.com'], reply_to: data.email,
+        from: process.env.RESEND_FROM, to: ['ennefrd@gmail.com'], reply_to: data.email,
         subject: 'Solicitud de cotización en Ennef',
         text: ['Nombre: ' + data.name, 'Correo: ' + data.email, 'Negocio: ' + data.business,
           'Servicio: ' + data.service, '', data.message].join('\n')
