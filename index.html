@@ -52,6 +52,12 @@
     @media(max-width:700px){.work.fuimono{grid-template-columns:1fr}.fuimono-preview{height:250px}}
     .nav-end{display:flex;align-items:center;gap:10px}.lang{display:inline-flex;padding:3px;border:1px solid var(--line);border-radius:999px;background:#fff}.lang button{min-width:38px;height:32px;padding:0 10px;border:0;border-radius:999px;background:none;color:var(--muted);font-size:.8rem;font-weight:800;letter-spacing:.04em;cursor:pointer;transition:.2s}.lang button[aria-pressed="true"]{background:var(--purple);color:#fff}.lang button:not([aria-pressed="true"]):hover{color:var(--purple)}
       .contact .links a{display:inline-flex;align-items:center;gap:12px;width:fit-content}.contact .links svg{width:22px;height:22px;flex:0 0 22px}
+    .work.elegance{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;min-height:0}
+    .elegance-preview{display:flex;align-items:center;justify-content:center;padding:24px;background:#f7f5fb;min-width:0}
+    .elegance-preview img{display:block;width:100%;height:auto}
+    .elegance-link{display:inline-flex;align-items:center;gap:8px;margin-top:20px;color:var(--purple);font-weight:700}
+    .elegance-link:focus-visible,.elegance-preview:focus-visible{outline:3px solid var(--purple);outline-offset:-3px}
+    @media(max-width:900px){.work.elegance{grid-template-columns:1fr}.elegance-preview{padding:16px}}
   </style>
 </head>
 <body>
@@ -113,6 +119,11 @@
     <section class="portfolio" id="portafolio"><div class="wrap">
       <div class="head"><div><span class="eyebrow">Portafolio</span><h2>Interfaces reales para operaciones, ventas y marcas digitales.</h2></div><p>Una muestra de dashboards, sistemas administrativos, CRM y ecommerce diseñados para verse claros, modernos y listos para vender.</p></div>
       <div class="portfolio-grid">
+        <article class="work elegance" id="elegance-lovers">
+          <a class="elegance-preview" href="https://elegancelovers.com.do/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la página web de Elegance Lovers (abre en otra pestaña)"><img src="assets/portfolio/elegance-lovers.webp" alt="Página web de Elegance Lovers con catálogo de productos personalizados y cotizaciones por WhatsApp" width="1536" height="1024" loading="lazy" decoding="async"></a>
+          <div class="work-body"><span class="work-kind">Desarrollo web</span><h3>Elegance Lovers</h3><p>Nos encargamos de todo: configuración del dominio, diseño, desarrollo y publicación de su página web. Un catálogo de productos personalizados con contacto por WhatsApp para facilitar las cotizaciones.</p><div class="work-points"><span>Dominio</span><span>Diseño web</span><span>Catálogo</span><span>WhatsApp</span></div><a class="elegance-link" href="https://elegancelovers.com.do/" target="_blank" rel="noopener noreferrer">Ver sitio web <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div>
+        </article>
+
         <article class="work fuimono">
           <a class="fuimono-preview" href="assets/portfolio/fuimono-whatsapp.png" aria-label="Ampliar la conversación con Fuimono RD"><img src="assets/portfolio/fuimono-whatsapp.png" alt="Conversación en WhatsApp para consultar las fiestas de hoy con Fuimono RD" loading="lazy"></a>
           <div class="work-body"><span class="work-kind">Automatización</span><h3>Bot de WhatsApp para Fuimono RD</h3><p>Desarrollé este bot para que la comunidad de Fuimono RD pueda consultar qué hay para hoy. Al elegir una categoría en WhatsApp, recibe los eventos del día con su horario, lugar y enlace a la agenda.</p><div class="work-points"><span>WhatsApp</span><span>Agenda de eventos</span></div><a class="fuimono-link" href="assets/portfolio/fuimono-whatsapp.png">Ver conversación completa <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l-2 2V11.5a9.5 9.5 0 0 1 19 0Z"/><path d="M7 9h9M7 13h6"/></svg></a></div>
@@ -194,6 +205,10 @@
       'Flujos activos':'Active workflows','Reportes automáticos':'Automated reports','Soporte':'Support',
       'Interfaces reales para operaciones, ventas y marcas digitales.':'Real interfaces for operations, sales and digital brands.',
       'Una muestra de dashboards, sistemas administrativos, CRM y ecommerce diseñados para verse claros, modernos y listos para vender.':'A sample of dashboards, admin systems, CRMs and ecommerce designed to look clear, modern and ready to sell.',
+      'Visitar la página web de Elegance Lovers (abre en otra pestaña)':'Visit the Elegance Lovers website (opens in a new tab)',
+      'Página web de Elegance Lovers con catálogo de productos personalizados y cotizaciones por WhatsApp':'Elegance Lovers website with a personalized product catalog and quotes via WhatsApp',
+      'Nos encargamos de todo: configuración del dominio, diseño, desarrollo y publicación de su página web. Un catálogo de productos personalizados con contacto por WhatsApp para facilitar las cotizaciones.':'We handled everything: domain setup, design, development and website launch. A personalized product catalog with WhatsApp contact to make requesting quotes easier.',
+      'Dominio':'Domain','Diseño web':'Web design','Ver sitio web':'View website',
       'Ampliar la conversación con Fuimono RD':'Enlarge the conversation with Fuimono RD','Conversación en WhatsApp para consultar las fiestas de hoy con Fuimono RD':'WhatsApp conversation checking today’s parties with Fuimono RD',
       'Bot de WhatsApp para Fuimono RD':'WhatsApp bot for Fuimono RD',
       'Desarrollé este bot para que la comunidad de Fuimono RD pueda consultar qué hay para hoy. Al elegir una categoría en WhatsApp, recibe los eventos del día con su horario, lugar y enlace a la agenda.':'I built this bot so the Fuimono RD community can check what’s on today. After picking a category in WhatsApp, they get the day’s events with time, venue and a link to the calendar.',
