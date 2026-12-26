@@ -58,6 +58,14 @@
     .elegance-link{display:inline-flex;align-items:center;gap:8px;margin-top:20px;color:var(--purple);font-weight:700}
     .elegance-link:focus-visible,.elegance-preview:focus-visible{outline:3px solid var(--purple);outline-offset:-3px}
     @media(max-width:900px){.work.elegance{grid-template-columns:1fr}.elegance-preview{padding:16px}}
+    .web-previews{position:relative;display:flex;align-items:center;min-width:0;min-height:410px;padding:28px 24px;background:#f7f5fb}
+    .web-desktop{display:block;width:83%;min-width:0}
+    .web-desktop img{display:block;width:100%;height:auto;border-radius:10px}
+    .web-phone{position:relative;display:block;width:29%;flex-shrink:0;margin-left:-12%;margin-top:40px;border:5px solid #211d27;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 12px 28px #16072b26;aspect-ratio:390/844}
+    .web-phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+    .work.fuimono-site{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;min-height:0}
+    .fuimono-site .web-previews{background:#fff3e9}
+    @media(max-width:900px){.work.fuimono-site{grid-template-columns:1fr}.web-previews{min-height:0;padding:22px 16px}.web-phone{border-width:4px;border-radius:18px}}
   </style>
 </head>
 <body>
@@ -120,10 +128,20 @@
       <div class="head"><div><span class="eyebrow">Portafolio</span><h2>Interfaces reales para operaciones, ventas y marcas digitales.</h2></div><p>Una muestra de dashboards, sistemas administrativos, CRM y ecommerce diseñados para verse claros, modernos y listos para vender.</p></div>
       <div class="portfolio-grid">
         <article class="work elegance" id="elegance-lovers">
-          <a class="elegance-preview" href="https://elegancelovers.com.do/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la página web de Elegance Lovers (abre en otra pestaña)"><img src="assets/portfolio/elegance-lovers.webp" alt="Página web de Elegance Lovers con catálogo de productos personalizados y cotizaciones por WhatsApp" width="1536" height="1024" loading="lazy" decoding="async"></a>
+          <div class="web-previews">
+            <a class="web-desktop" href="https://elegancelovers.com.do/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la página web de Elegance Lovers (abre en otra pestaña)"><img src="assets/portfolio/elegance-lovers.webp" alt="Página web de Elegance Lovers con catálogo de productos personalizados y cotizaciones por WhatsApp" width="1536" height="1024" loading="lazy" decoding="async"></a>
+            <a class="web-phone" href="assets/portfolio/elegance-lovers-mobile.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar captura móvil de Elegance Lovers"><img src="assets/portfolio/elegance-lovers-mobile.jpg" alt="Vista móvil de la página web de Elegance Lovers" width="780" height="1688" loading="lazy" decoding="async"></a>
+          </div>
           <div class="work-body"><span class="work-kind">Desarrollo web</span><h3>Elegance Lovers</h3><p>Nos encargamos de todo: configuración del dominio, diseño, desarrollo y publicación de su página web. Un catálogo de productos personalizados con contacto por WhatsApp para facilitar las cotizaciones.</p><div class="work-points"><span>Dominio</span><span>Diseño web</span><span>Catálogo</span><span>WhatsApp</span></div><a class="elegance-link" href="https://elegancelovers.com.do/" target="_blank" rel="noopener noreferrer">Ver sitio web <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div>
         </article>
 
+        <article class="work fuimono-site" id="fuimono-web">
+          <div class="web-previews">
+            <a class="web-desktop" href="https://fuimonord.com/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Fuimono RD (abre en otra pestaña)"><img src="assets/portfolio/fuimono-web-desktop.jpg" alt="Página web de Fuimono RD con buscador y agenda de eventos en República Dominicana" width="1440" height="1100" loading="lazy" decoding="async"></a>
+            <a class="web-phone" href="assets/portfolio/fuimono-web-mobile.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar captura móvil de Fuimono RD"><img src="assets/portfolio/fuimono-web-mobile.jpg" alt="Vista móvil de la página web de Fuimono RD" width="780" height="1688" loading="lazy" decoding="async"></a>
+          </div>
+          <div class="work-body"><span class="work-kind">Reestructuración web</span><h3>Fuimono RD</h3><p>Reorganizamos la estructura de fuimonord.com para facilitar la búsqueda de eventos y planes en República Dominicana. Nos encargamos de su mantenimiento y mejora continua para que la plataforma siga evolucionando.</p><div class="work-points"><span>WordPress</span><span>Estructura web</span><span>Agenda de eventos</span><span>Mejora continua</span></div><a class="elegance-link" href="https://fuimonord.com/" target="_blank" rel="noopener noreferrer">Ver sitio web <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div>
+        </article>
         <article class="work fuimono">
           <a class="fuimono-preview" href="assets/portfolio/fuimono-whatsapp.png" aria-label="Ampliar la conversación con Fuimono RD"><img src="assets/portfolio/fuimono-whatsapp.png" alt="Conversación en WhatsApp para consultar las fiestas de hoy con Fuimono RD" loading="lazy"></a>
           <div class="work-body"><span class="work-kind">Automatización</span><h3>Bot de WhatsApp para Fuimono RD</h3><p>Desarrollé este bot para que la comunidad de Fuimono RD pueda consultar qué hay para hoy. Al elegir una categoría en WhatsApp, recibe los eventos del día con su horario, lugar y enlace a la agenda.</p><div class="work-points"><span>WhatsApp</span><span>Agenda de eventos</span></div><a class="fuimono-link" href="assets/portfolio/fuimono-whatsapp.png">Ver conversación completa <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l-2 2V11.5a9.5 9.5 0 0 1 19 0Z"/><path d="M7 9h9M7 13h6"/></svg></a></div>
@@ -209,6 +227,16 @@
       'Página web de Elegance Lovers con catálogo de productos personalizados y cotizaciones por WhatsApp':'Elegance Lovers website with a personalized product catalog and quotes via WhatsApp',
       'Nos encargamos de todo: configuración del dominio, diseño, desarrollo y publicación de su página web. Un catálogo de productos personalizados con contacto por WhatsApp para facilitar las cotizaciones.':'We handled everything: domain setup, design, development and website launch. A personalized product catalog with WhatsApp contact to make requesting quotes easier.',
       'Dominio':'Domain','Diseño web':'Web design','Ver sitio web':'View website',
+      "Ampliar captura móvil de Elegance Lovers":"Enlarge the Elegance Lovers mobile screenshot",
+      "Vista móvil de la página web de Elegance Lovers":"Mobile view of the Elegance Lovers website",
+      "Visitar Fuimono RD (abre en otra pestaña)":"Visit Fuimono RD (opens in a new tab)",
+      "Página web de Fuimono RD con buscador y agenda de eventos en República Dominicana":"Fuimono RD website with event search and calendar in the Dominican Republic",
+      "Ampliar captura móvil de Fuimono RD":"Enlarge the Fuimono RD mobile screenshot",
+      "Vista móvil de la página web de Fuimono RD":"Mobile view of the Fuimono RD website",
+      "Reestructuración web":"Website restructuring",
+      "Reorganizamos la estructura de fuimonord.com para facilitar la búsqueda de eventos y planes en República Dominicana. Nos encargamos de su mantenimiento y mejora continua para que la plataforma siga evolucionando.":"We reorganized the structure of fuimonord.com to make finding events and things to do in the Dominican Republic easier. We handle ongoing maintenance and improvements so the platform keeps evolving.",
+      "Estructura web":"Website structure",
+      "Mejora continua":"Ongoing improvements",
       'Ampliar la conversación con Fuimono RD':'Enlarge the conversation with Fuimono RD','Conversación en WhatsApp para consultar las fiestas de hoy con Fuimono RD':'WhatsApp conversation checking today’s parties with Fuimono RD',
       'Bot de WhatsApp para Fuimono RD':'WhatsApp bot for Fuimono RD',
       'Desarrollé este bot para que la comunidad de Fuimono RD pueda consultar qué hay para hoy. Al elegir una categoría en WhatsApp, recibe los eventos del día con su horario, lugar y enlace a la agenda.':'I built this bot so the Fuimono RD community can check what’s on today. After picking a category in WhatsApp, they get the day’s events with time, venue and a link to the calendar.',
