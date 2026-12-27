@@ -49,15 +49,51 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ennefrd.com/servicios/sistemas-a-la-medida/"/>
   </url>
   <url>
-    <loc>https://ennefrd.com/privacidad.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://ennefrd.com/privacidad.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ennefrd.com/en/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ennefrd.com/privacidad.html"/>
+    <loc>https://ennefrd.com/legal/politica-de-privacidad/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ennefrd.com/legal/politica-de-privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ennefrd.com/en/legal/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ennefrd.com/legal/politica-de-privacidad/"/>
   </url>
   <url>
-    <loc>https://ennefrd.com/en/privacy.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://ennefrd.com/privacidad.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ennefrd.com/en/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ennefrd.com/privacidad.html"/>
+    <loc>https://ennefrd.com/en/legal/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ennefrd.com/legal/politica-de-privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ennefrd.com/en/legal/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ennefrd.com/legal/politica-de-privacidad/"/>
+  </url>
+  <url>
+    <loc>https://ennefrd.com/legal/terminos-y-condiciones/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ennefrd.com/legal/terminos-y-condiciones/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ennefrd.com/en/legal/terms-of-service/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ennefrd.com/legal/terminos-y-condiciones/"/>
+  </url>
+  <url>
+    <loc>https://ennefrd.com/en/legal/terms-of-service/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ennefrd.com/legal/terminos-y-condiciones/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ennefrd.com/en/legal/terms-of-service/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ennefrd.com/legal/terminos-y-condiciones/"/>
+  </url>
+  <url>
+    <loc>https://ennefrd.com/legal/politica-de-reembolsos/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ennefrd.com/legal/politica-de-reembolsos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ennefrd.com/en/legal/refund-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ennefrd.com/legal/politica-de-reembolsos/"/>
+  </url>
+  <url>
+    <loc>https://ennefrd.com/en/legal/refund-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ennefrd.com/legal/politica-de-reembolsos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ennefrd.com/en/legal/refund-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ennefrd.com/legal/politica-de-reembolsos/"/>
+  </url>
+  <url>
+    <loc>https://ennefrd.com/legal/descargo-de-responsabilidad/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ennefrd.com/legal/descargo-de-responsabilidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ennefrd.com/en/legal/service-disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ennefrd.com/legal/descargo-de-responsabilidad/"/>
+  </url>
+  <url>
+    <loc>https://ennefrd.com/en/legal/service-disclaimer/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ennefrd.com/legal/descargo-de-responsabilidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ennefrd.com/en/legal/service-disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ennefrd.com/legal/descargo-de-responsabilidad/"/>
   </url>
 </urlset>

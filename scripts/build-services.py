@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Genera las páginas de servicio (ES en /servicios/, EN en /en/services/).
 Uso: python3 scripts/build-services.py   (desde la raíz del repositorio)"""
-import json, os, html
+import json, os, html, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from sitelib import footer_html
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://ennefrd.com'
@@ -135,13 +137,6 @@ UI = {
 }
 e = html.escape
 
-def footer_links(lang):
-    out = []
-    names = {'es': {'web': 'Diseño web', 'auto': 'Automatización', 'sys': 'Sistemas'}, 'en': {'web': 'Web design', 'auto': 'Automation', 'sys': 'Systems'}}[lang]
-    for p in PAGES:
-        out.append(f'<a href="{p[lang + "_slug"]}">{names[p["key"]]}</a>')
-    return ''.join(out)
-
 def render(p, lang):
     c, u = p[lang], UI[lang]
     other = 'en' if lang == 'es' else 'es'
@@ -195,6 +190,7 @@ def render(p, lang):
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/service.css">
+  <link rel="stylesheet" href="/footer.css">
 </head>
 <body>
   <header class="top"><div class="wrap bar"><a class="brand" href="{u['home']}">ennef<span>.</span></a>
@@ -209,7 +205,7 @@ def render(p, lang):
     <section><div class="wrap narrow"><h2>{u['faq']}</h2>{faq}</div></section>
     <section class="cta"><div class="wrap"><h2>{u['cta_h']}</h2><p>{u['cta_p']}</p><div class="actions"><a class="btn light" href="{u['contact']}">{u['cta']}</a><a class="btn ghost-l" href="{WA}" rel="noopener">{u['cta2']}</a></div></div></section>
   </main>
-  <footer><div class="wrap foot"><a class="brand" href="{u['home']}">ennef<span>.</span></a><span>{u['foot']}</span>{footer_links(lang)}<a href="{u['priv']}">{u['privt']}</a><a href="#" data-cookie-settings>{u['cook']}</a></div></footer>
+  {footer_html(lang, p['es_slug'], p['en_slug'])}
 </body>
 </html>
 '''

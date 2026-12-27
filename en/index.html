@@ -24,6 +24,7 @@
   <script src="/consent.js"></script>
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="/footer.css">
   <!-- Google tag (gtag.js) -->
   <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-Z92DLK2X8Y"></script>
   <script>
@@ -111,7 +112,7 @@
 
     <div class="people"><div class="wrap people-grid">
       <div class="people-photo"><img src="/assets/emprendedora.webp" alt="Entrepreneur working in a bright office" loading="lazy" width="1000" height="1498"><span>Your business deserves to look professional.</span></div>
-      <div class="people-side"><div class="people-copy"><h3>Technology with a human touch.</h3><p>We listen to your idea, speak plainly and build a solution that fits you.</p></div><div class="people-photo"><img src="/assets/equipo-reunion.webp" alt="Diverse team collaborating in a work meeting" loading="lazy" width="1400" height="934"><span>We build it with you.</span></div></div>
+      <div class="people-side" id="nosotros"><div class="people-copy"><h3>Technology with a human touch.</h3><p>We listen to your idea, speak plainly and build a solution that fits you.</p></div><div class="people-photo"><img src="/assets/equipo-reunion.webp" alt="Diverse team collaborating in a work meeting" loading="lazy" width="1400" height="934"><span>We build it with you.</span></div></div>
     </div></div>
 
     <section class="services" id="servicios"><div class="wrap">
@@ -200,7 +201,42 @@
     </div></section>
   </main>
 
-  <footer><div class="wrap footer"><a class="brand" href="#inicio">ennef<span>.</span></a><span>© 2026 Ennef · Santo Domingo, DR</span><a href="mailto:ventas@ennefrd.com">Contact</a><a href="/en/services/web-design-dominican-republic/">Web design</a><a href="/en/services/whatsapp-automation/">Automation</a><a href="/en/services/custom-software/">Systems</a><a href="/en/privacy.html">Privacy</a><a href="#" data-cookie-settings="">Cookies</a></div></footer>
+  <!--footer:start-->
+  <footer class="sf" aria-label="Site footer">
+    <div class="sf-wrap">
+      <div class="sf-grid">
+        <div class="sf-brand">
+          <a class="sf-logo" href="/en/" aria-label="Ennef, home">ennef<span>.</span></a>
+          <address>
+            <a href="mailto:ventas@ennefrd.com">ventas@ennefrd.com</a>
+            <span>Dominican Republic</span>
+            <span>Serving clients internationally.</span>
+            <span>Postal address: <mark class="sf-pending">[PENDING: business postal address]</mark></span>
+          </address>
+        </div>
+        <nav class="sf-col" aria-labelledby="sf-company">
+          <h2 id="sf-company">Company</h2>
+          <ul>
+            <li><a href="/en/#nosotros">About Us</a></li>
+            <li><a href="/en/#servicios">Services</a>
+              <ul><li><a href="/en/services/web-design-dominican-republic/">Web design</a></li><li><a href="/en/services/whatsapp-automation/">Automation</a></li><li><a href="/en/services/custom-software/">Custom software</a></li></ul></li>
+            <li><a href="/en/#portafolio">Portfolio</a></li>
+            <li><a href="/en/#contacto">Contact</a></li>
+          </ul>
+        </nav>
+        <nav class="sf-col" aria-labelledby="sf-legal">
+          <h2 id="sf-legal">Legal</h2>
+          <ul><li><a href="/en/legal/privacy-policy/">Privacy Policy</a></li><li><a href="/en/legal/terms-of-service/">Terms of Service</a></li><li><a href="/en/legal/refund-policy/">Refund Policy</a></li><li><a href="/en/legal/service-disclaimer/">Service Disclaimer</a></li><li><a href="/en/legal/unsubscribe/">Unsubscribe</a></li></ul>
+        </nav>
+      </div>
+      <div class="sf-bar">
+        <p>© <span data-year>2026</span> ENNEF. All rights reserved. <a href="#" data-cookie-settings>Cookies</a></p>
+        <nav aria-label="Language" class="sf-lang"><a href="/" lang="es" hreflang="es">Español</a><a href="/en/" lang="en" hreflang="en" aria-current="true">English</a></nav>
+      </div>
+    </div>
+    <script>document.querySelectorAll('[data-year]').forEach(function(e){e.textContent=new Date().getFullYear()})</script>
+  </footer>
+  <!--footer:end-->
   <script>
     // ---- Idioma (ES / EN) ----
     const EN = {

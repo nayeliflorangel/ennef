@@ -1,0 +1,32 @@
+/* Páginas legales de Ennef */
+:root{--ink:#080817;--deep:#16072b;--purple:#7c3aed;--lilac:#a970ff;--muted:#4a4360;--line:#e3dcef}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.7 "DM Sans",system-ui,sans-serif}
+a{color:var(--purple);text-underline-offset:3px}a:hover{color:#5b21b6}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--lilac);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;padding:10px 16px;background:#fff;color:var(--ink);border-radius:8px}.skip:focus{left:12px}
+.lw{width:min(1120px,calc(100% - 32px));margin:0 auto}
+h1,h2,.brand{font-family:Manrope,"DM Sans",sans-serif;letter-spacing:-.02em;line-height:1.15}
+.lh{background:var(--deep);color:#fff}.lbar{display:flex;align-items:center;justify-content:space-between;min-height:64px}
+.lh a{color:#fff;text-decoration:none}.brand{font-weight:800;font-size:1.5rem}.brand span{color:var(--lilac)}
+.lh nav{display:flex;align-items:center;gap:18px;font-weight:600;font-size:.95rem}.lh .lang{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 14px;font-size:.85rem}
+.lh a:hover{text-decoration:underline}
+.lhero{background:var(--deep);color:#fff;padding:36px 0 56px;border-top:1px solid rgba(255,255,255,.1)}
+.eyebrow{margin:0 0 10px;color:var(--lilac);font:700 .8rem/1 "DM Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.lhero h1{margin:0 0 14px;font-size:clamp(2rem,5vw,3.2rem)}.meta{margin:0 0 14px;color:#cdbfe3;font-size:.95rem}.intro{margin:0;max-width:68ch;color:#e8defa;font-size:1.1rem}
+.lgrid{display:grid;grid-template-columns:260px minmax(0,1fr);gap:56px;padding:56px 0 80px}
+.toc{position:sticky;top:20px;align-self:start;max-height:calc(100vh - 40px);overflow:auto;font-size:.92rem}
+.toc h2{margin:0 0 12px;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-family:"DM Sans",sans-serif}
+.toc ol{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}.toc li{margin:0}.toc a{display:block;padding:6px 0 6px 14px;color:var(--muted);text-decoration:none;line-height:1.4}.toc a:hover{color:var(--purple)}
+.prose{max-width:72ch}.prose section{padding:0 0 12px;margin:0 0 30px;border-bottom:1px solid var(--line)}.prose section:last-child{border:0}
+.prose h2{margin:0 0 12px;font-size:1.5rem}.prose p{margin:0 0 14px}.prose ul{margin:0 0 14px;padding-left:22px}.prose li{margin:0 0 8px}
+.prose code{padding:1px 6px;background:#f3eefb;border-radius:4px;font-size:.9em}
+mark.pending{background:#efe3ff;color:#3b0a8c;padding:1px 5px;border-radius:4px;border:1px dashed var(--purple)}
+.unsub{max-width:480px;margin:0 0 36px;padding:0 0 30px;border-bottom:1px solid var(--line)}
+.unsub label{display:block;margin:0 0 6px;font-weight:700}.unsub input[type=email]{width:100%;min-height:50px;padding:0 14px;border:1.5px solid #8a819e;border-radius:10px;font:inherit}
+.unsub button{margin-top:16px;min-height:50px;padding:0 28px;border:0;border-radius:999px;background:var(--purple);color:#fff;font:700 1rem "DM Sans",sans-serif;cursor:pointer}.unsub button:disabled{opacity:.6;cursor:wait}
+.unsub .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+#unsub-status{min-height:1.6em;margin:14px 0 0;color:var(--muted)}.err,#unsub-status.err{color:#a1123a;font-weight:600}
+.unsub-done{max-width:480px;margin:0 0 36px;padding:22px;border:2px solid var(--purple);border-radius:14px;background:#faf7ff}.unsub-done h2{margin:0 0 8px;font-size:1.3rem}.unsub-done p{margin:0}
+@media(max-width:900px){.lgrid{grid-template-columns:1fr;gap:28px;padding-top:36px}.toc{position:static;max-height:none;border:1px solid var(--line);border-radius:12px;padding:16px 18px}.toc ol{columns:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

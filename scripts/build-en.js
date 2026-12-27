@@ -37,11 +37,7 @@ function swap(s, from, to) {
   s = swap(s, "let lang = 'es';", "let lang = 'en';");
   // rutas absolutas para que funcione desde /en/
   s = s.replace(/(src|href)="(?!https?:|mailto:|#|\/|data:)([^"]+)"/g, (m, a, b) => `${a}="/${b}"`);
-  // enlaces internos a la versión en inglés
-  s = swap(s, 'href="/privacidad.html"', 'href="/en/privacy.html"');
-  s = swap(s, 'href="/servicios/diseno-web-santo-domingo/"', 'href="/en/services/web-design-dominican-republic/"');
-  s = swap(s, 'href="/servicios/automatizacion-whatsapp/"', 'href="/en/services/whatsapp-automation/"');
-  s = swap(s, 'href="/servicios/sistemas-a-la-medida/"', 'href="/en/services/custom-software/"');
+  // el pie de página (enlaces, idioma) lo inyecta scripts/build-footer.py después de este paso
 
   fs.mkdirSync(path.join(ROOT, 'en'), { recursive: true });
   fs.writeFileSync(path.join(ROOT, 'en', 'index.html'), s);

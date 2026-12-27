@@ -25,6 +25,7 @@
   <script src="/consent.js"></script>
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="/footer.css">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z92DLK2X8Y"></script>
   <script>
@@ -112,7 +113,7 @@
 
     <div class="people"><div class="wrap people-grid">
       <div class="people-photo"><img src="assets/emprendedora.webp" alt="Emprendedora trabajando desde una oficina luminosa" loading="lazy" width="1000" height="1498"><span>Tu negocio merece verse profesional.</span></div>
-      <div class="people-side"><div class="people-copy"><h3>Tecnología con trato humano.</h3><p>Escuchamos tu idea, hablamos claro y construimos una solución que se adapte a ti.</p></div><div class="people-photo"><img src="assets/equipo-reunion.webp" alt="Equipo diverso colaborando en una reunión de trabajo" loading="lazy" width="1400" height="934"><span>Creamos contigo.</span></div></div>
+      <div class="people-side" id="nosotros"><div class="people-copy"><h3>Tecnología con trato humano.</h3><p>Escuchamos tu idea, hablamos claro y construimos una solución que se adapte a ti.</p></div><div class="people-photo"><img src="assets/equipo-reunion.webp" alt="Equipo diverso colaborando en una reunión de trabajo" loading="lazy" width="1400" height="934"><span>Creamos contigo.</span></div></div>
     </div></div>
 
     <section class="services" id="servicios"><div class="wrap">
@@ -201,7 +202,42 @@
     </div></section>
   </main>
 
-  <footer><div class="wrap footer"><a class="brand" href="#inicio">ennef<span>.</span></a><span>© 2026 Ennef · Santo Domingo, RD</span><a href="mailto:ventas@ennefrd.com">Contacto</a><a href="/servicios/diseno-web-santo-domingo/">Diseño web</a><a href="/servicios/automatizacion-whatsapp/">Automatización</a><a href="/servicios/sistemas-a-la-medida/">Sistemas</a><a href="privacidad.html">Privacidad</a><a href="#" data-cookie-settings>Cookies</a></div></footer>
+  <!--footer:start-->
+  <footer class="sf" aria-label="Pie de página">
+    <div class="sf-wrap">
+      <div class="sf-grid">
+        <div class="sf-brand">
+          <a class="sf-logo" href="/" aria-label="Ennef, inicio">ennef<span>.</span></a>
+          <address>
+            <a href="mailto:ventas@ennefrd.com">ventas@ennefrd.com</a>
+            <span>República Dominicana</span>
+            <span>Servicios para clientes en todo el mundo.</span>
+            <span>Dirección postal: <mark class="sf-pending">[PENDIENTE: dirección postal comercial]</mark></span>
+          </address>
+        </div>
+        <nav class="sf-col" aria-labelledby="sf-company">
+          <h2 id="sf-company">Empresa</h2>
+          <ul>
+            <li><a href="/#nosotros">Sobre nosotros</a></li>
+            <li><a href="/#servicios">Servicios</a>
+              <ul><li><a href="/servicios/diseno-web-santo-domingo/">Diseño web</a></li><li><a href="/servicios/automatizacion-whatsapp/">Automatización</a></li><li><a href="/servicios/sistemas-a-la-medida/">Sistemas a la medida</a></li></ul></li>
+            <li><a href="/#portafolio">Portafolio</a></li>
+            <li><a href="/#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+        <nav class="sf-col" aria-labelledby="sf-legal">
+          <h2 id="sf-legal">Legal</h2>
+          <ul><li><a href="/legal/politica-de-privacidad/">Política de privacidad</a></li><li><a href="/legal/terminos-y-condiciones/">Términos y condiciones</a></li><li><a href="/legal/politica-de-reembolsos/">Política de reembolsos</a></li><li><a href="/legal/descargo-de-responsabilidad/">Descargo de responsabilidad</a></li><li><a href="/legal/cancelar-suscripcion/">Cancelar suscripción</a></li></ul>
+        </nav>
+      </div>
+      <div class="sf-bar">
+        <p>© <span data-year>2026</span> ENNEF. Todos los derechos reservados. <a href="#" data-cookie-settings>Cookies</a></p>
+        <nav aria-label="Idioma" class="sf-lang"><a href="/" lang="es" hreflang="es" aria-current="true">Español</a><a href="/en/" lang="en" hreflang="en">English</a></nav>
+      </div>
+    </div>
+    <script>document.querySelectorAll('[data-year]').forEach(function(e){e.textContent=new Date().getFullYear()})</script>
+  </footer>
+  <!--footer:end-->
   <script>
     // ---- Idioma (ES / EN) ----
     const EN = {

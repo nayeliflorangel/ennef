@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#16072b">
+  <title>Unsubscribe | Ennef</title>
+  <meta name="description" content="Ask to stop receiving commercial emails from ENNEF. We only need your email address.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://ennefrd.com/en/legal/unsubscribe/">
+  <link rel="alternate" hreflang="es" href="https://ennefrd.com/legal/cancelar-suscripcion/">
+  <link rel="alternate" hreflang="en" href="https://ennefrd.com/en/legal/unsubscribe/">
+  <link rel="alternate" hreflang="x-default" href="https://ennefrd.com/legal/cancelar-suscripcion/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Unsubscribe | Ennef">
+  <meta property="og:description" content="Ask to stop receiving commercial emails from ENNEF. We only need your email address.">
+  <meta property="og:url" content="https://ennefrd.com/en/legal/unsubscribe/">
+  <meta property="og:image" content="https://ennefrd.com/ennef-thumbnail-web.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_DO">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Unsubscribe", "url": "https://ennefrd.com/en/legal/unsubscribe/", "inLanguage": "en", "dateModified": "2026-12-27", "isPartOf": {"@type": "WebSite", "name": "Ennef", "url": "https://ennefrd.com/"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ennef", "item": "https://ennefrd.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Unsubscribe", "item": "https://ennefrd.com/en/legal/unsubscribe/"}]}</script>
+  <script src="/consent.js"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z92DLK2X8Y"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Z92DLK2X8Y');</script>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/legal.css">
+  <link rel="stylesheet" href="/footer.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Skip to content</a>
+  <header class="lh"><div class="lw lbar"><a class="brand" href="/en/" aria-label="Ennef, home">ennef<span>.</span></a>
+    <nav aria-label="Legal"><a href="/en/">Home</a><a class="lang" href="/legal/cancelar-suscripcion/" hreflang="es" lang="es">Español</a></nav></div></header>
+  <div class="lhero"><div class="lw"><p class="eyebrow">Legal</p><h1>Unsubscribe</h1>
+    <p class="meta">Last updated: <time datetime="2026-12-27">December 27, 2026</time></p><p class="intro">Enter your email address to stop receiving commercial communications from ENNEF. No login is needed, it is free and we do not ask for any other information.</p></div></div>
+  <div class="lw lgrid">
+    <nav class="toc" aria-label="Contents"><h2>Contents</h2><ol><li><a href="#how">How it works</a></li><li><a href="#alternative">Alternative by email</a></li><li><a href="#data">What we store</a></li></ol></nav>
+    <main id="contenido" class="prose">
+<form id="unsub-form" class="unsub" novalidate>
+  <label for="unsub-email">Email address</label>
+  <input id="unsub-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254">
+  <div class="hp" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+  <button type="submit">Unsubscribe</button>
+  <p id="unsub-status" role="status" aria-live="polite"></p>
+</form>
+<div id="unsub-done" class="unsub-done" tabindex="-1" hidden><h2>Request recorded</h2><p>We recorded your request. You will stop receiving commercial communications from ENNEF; we process it within 10 business days.</p></div>
+<noscript><p class="err">This page needs JavaScript. If you cannot use it, write to ventas@ennefrd.com with the subject “Unsubscribe”.</p></noscript>
+<script>(function(){
+  var API="https://ennefrd-cotizaciones.vercel.app/api/unsubscribe",form=document.getElementById('unsub-form'),status=document.getElementById('unsub-status'),done=document.getElementById('unsub-done');
+  var T={"invalid": "Enter a valid email address.", "limit": "There are too many requests right now. Please try again later or write to ventas@ennefrd.com.", "fail": "We could not record your request. Please try again later or write to ventas@ennefrd.com with the subject “Unsubscribe”.", "sending": "Sending…"};
+  try{var q=new URLSearchParams(location.search).get('email');if(q)form.email.value=q.slice(0,254);}catch(e){}
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var email=form.email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||email.length>254){status.textContent=T.invalid;status.className='err';form.email.focus();return;}
+    var btn=form.querySelector('button');btn.disabled=true;status.className='';status.textContent=T.sending;
+    fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,website:form.website.value,lang:document.documentElement.lang})})
+      .then(function(r){return r.json().catch(function(){return {};}).then(function(j){return {status:r.status,ok:r.ok&&j.ok===true};});})
+      .then(function(r){
+        if(r.ok){form.hidden=true;status.textContent='';done.hidden=false;done.focus();return;}
+        status.className='err';status.textContent=r.status===400?T.invalid:(r.status===429?T.limit:T.fail);btn.disabled=false;
+      })
+      .catch(function(){status.className='err';status.textContent=T.fail;btn.disabled=false;});
+  });
+})();</script>
+<section id="how"><h2>1. How it works</h2>
+<ul><li>We only ask for your email address.</li><li>You will see a confirmation only when your request has been recorded.</li><li>We process requests within <strong>10 business days</strong>. In the meantime you may still receive a message that was already scheduled.</li><li>This mechanism stays available for at least 30 days after each commercial communication.</li><li>We will not use your address in future campaigns, nor sell or transfer it.</li><li>We may still send you transactional messages (for example, about an ongoing project or an invoice).</li></ul></section>
+<section id="alternative"><h2>2. Alternative by email</h2>
+<p>You can also write to <a href="mailto:ventas@ennefrd.com">ventas@ennefrd.com</a> with the subject “Unsubscribe” from the address you want excluded.</p></section>
+<section id="data"><h2>3. What we store</h2>
+<p>We store your email address, the request date, the language and an irreversible technical identifier of the connection to curb abuse. See the <a href="/en/legal/privacy-policy/">privacy policy</a>.</p></section>
+    </main>
+  </div>
+  <!--footer:start-->
+  <footer class="sf" aria-label="Site footer">
+    <div class="sf-wrap">
+      <div class="sf-grid">
+        <div class="sf-brand">
+          <a class="sf-logo" href="/en/" aria-label="Ennef, home">ennef<span>.</span></a>
+          <address>
+            <a href="mailto:ventas@ennefrd.com">ventas@ennefrd.com</a>
+            <span>Dominican Republic</span>
+            <span>Serving clients internationally.</span>
+            <span>Postal address: <mark class="sf-pending">[PENDING: business postal address]</mark></span>
+          </address>
+        </div>
+        <nav class="sf-col" aria-labelledby="sf-company">
+          <h2 id="sf-company">Company</h2>
+          <ul>
+            <li><a href="/en/#nosotros">About Us</a></li>
+            <li><a href="/en/#servicios">Services</a>
+              <ul><li><a href="/en/services/web-design-dominican-republic/">Web design</a></li><li><a href="/en/services/whatsapp-automation/">Automation</a></li><li><a href="/en/services/custom-software/">Custom software</a></li></ul></li>
+            <li><a href="/en/#portafolio">Portfolio</a></li>
+            <li><a href="/en/#contacto">Contact</a></li>
+          </ul>
+        </nav>
+        <nav class="sf-col" aria-labelledby="sf-legal">
+          <h2 id="sf-legal">Legal</h2>
+          <ul><li><a href="/en/legal/privacy-policy/">Privacy Policy</a></li><li><a href="/en/legal/terms-of-service/">Terms of Service</a></li><li><a href="/en/legal/refund-policy/">Refund Policy</a></li><li><a href="/en/legal/service-disclaimer/">Service Disclaimer</a></li><li><a href="/en/legal/unsubscribe/">Unsubscribe</a></li></ul>
+        </nav>
+      </div>
+      <div class="sf-bar">
+        <p>© <span data-year>2026</span> ENNEF. All rights reserved. <a href="#" data-cookie-settings>Cookies</a></p>
+        <nav aria-label="Language" class="sf-lang"><a href="/legal/cancelar-suscripcion/" lang="es" hreflang="es">Español</a><a href="/en/legal/unsubscribe/" lang="en" hreflang="en" aria-current="true">English</a></nav>
+      </div>
+    </div>
+    <script>document.querySelectorAll('[data-year]').forEach(function(e){e.textContent=new Date().getFullYear()})</script>
+  </footer>
+  <!--footer:end-->
+</body>
+</html>

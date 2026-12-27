@@ -15,8 +15,8 @@
 
   var en = (document.documentElement.lang || 'es').toLowerCase().indexOf('en') === 0;
   var T = en
-    ? { text: 'We use cookies for analytics and ads. You can accept or reject them at any time.', more: 'Learn more', yes: 'Accept', no: 'Reject', label: 'Cookie preferences', href: '/en/privacy.html' }
-    : { text: 'Usamos cookies para analítica y publicidad. Puedes aceptarlas o rechazarlas en cualquier momento.', more: 'Más información', yes: 'Aceptar', no: 'Rechazar', label: 'Preferencias de cookies', href: '/privacidad.html' };
+    ? { text: 'We use cookies for analytics and ads. You can accept or reject them at any time.', more: 'Learn more', yes: 'Accept', no: 'Reject', label: 'Cookie preferences', href: '/en/legal/privacy-policy/' }
+    : { text: 'Usamos cookies para analítica y publicidad. Puedes aceptarlas o rechazarlas en cualquier momento.', more: 'Más información', yes: 'Aceptar', no: 'Rechazar', label: 'Preferencias de cookies', href: '/legal/politica-de-privacidad/' };
 
   var box;
   function close(choice) {
