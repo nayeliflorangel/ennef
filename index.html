@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Ennef crea páginas web, sistemas y automatizaciones para negocios en República Dominicana.">
+  <link rel="canonical" href="https://ennefrd.com/">
+  <link rel="alternate" hreflang="es" href="https://ennefrd.com/">
+  <link rel="alternate" hreflang="en" href="https://ennefrd.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://ennefrd.com/">
+  <meta property="og:locale" content="es_DO">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:type" content="website">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Ennef","url":"https://ennefrd.com/","logo":"https://ennefrd.com/ennef-logo-web.jpg","image":"https://ennefrd.com/ennef-thumbnail-web.jpg","email":"ventas@ennefrd.com","telephone":"+1-829-747-1943","description":"Páginas web, sistemas y automatizaciones para negocios en República Dominicana.","areaServed":"DO","address":{"@type":"PostalAddress","addressLocality":"Santo Domingo","addressCountry":"DO"},"sameAs":["https://www.instagram.com/ennef.rd/"],"availableLanguage":["es","en"]}</script>
   <title>Ennef — Tecnología para hacer crecer tu negocio</title>
   <meta property="og:title" content="Ennef — Tecnología para hacer crecer tu negocio">
   <meta property="og:description" content="Páginas web, sistemas y automatizaciones para negocios en República Dominicana.">
@@ -288,7 +296,7 @@
     };
     const META = {
       es: { title: document.title, desc: document.querySelector('meta[name="description"]').content },
-      en: { title: 'Ennef — Technology to grow your business', desc: 'Ennef builds websites, systems and automations for businesses in the Dominican Republic.' }
+      en: { title: 'Ennef — Websites, Software & Automation for Businesses in the Dominican Republic', desc: 'Ennef builds websites, custom software and automations for businesses in the Dominican Republic. Local team in Santo Domingo, prices in DOP.' }
     };
     let lang = 'es';
     const t = s => (lang === 'en' && EN[s]) || s;
@@ -316,10 +324,8 @@
       document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
       try { localStorage.setItem('ennef-lang', lang); } catch {}
     }
-    document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
-    const urlLang = new URLSearchParams(location.search).get('lang');
-    let savedLang = null; try { savedLang = localStorage.getItem('ennef-lang'); } catch {}
-    if ((urlLang || savedLang) === 'en') setLang('en');
+    document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => { try { localStorage.setItem('ennef-lang', b.dataset.lang); } catch {} const to = b.dataset.lang === 'en' ? '/en/' : '/'; if (location.pathname !== to) location.href = to; }));
+    if (new URLSearchParams(location.search).get('lang') === 'en') location.replace('/en/' + location.hash);
 
     async function sendQuote(event) {
       event.preventDefault();
