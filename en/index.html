@@ -321,9 +321,9 @@
       document.title = META[lang].title;
       document.querySelector('meta[name="description"]').content = META[lang].desc;
       document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
-      try { localStorage.setItem('ennef-lang', lang); } catch {}
     }
-    document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => { try { localStorage.setItem('ennef-lang', b.dataset.lang); } catch {} const to = b.dataset.lang === 'en' ? '/en/' : '/'; if (location.pathname !== to) location.href = to; }));
+    try { localStorage.removeItem('ennef-lang'); } catch {}
+    document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => { const to = b.dataset.lang === 'en' ? '/en/' : '/'; if (location.pathname !== to) location.href = to; }));
     if (new URLSearchParams(location.search).get('lang') === 'en') location.replace('/en/' + location.hash);
 
     async function sendQuote(event) {
