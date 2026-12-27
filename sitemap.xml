@@ -12,4 +12,52 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ennefrd.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ennefrd.com/"/>
   </url>
+  <url>
+    <loc>https://ennefrd.com/servicios/diseno-web-santo-domingo/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ennefrd.com/servicios/diseno-web-santo-domingo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ennefrd.com/en/services/web-design-dominican-republic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ennefrd.com/servicios/diseno-web-santo-domingo/"/>
+  </url>
+  <url>
+    <loc>https://ennefrd.com/en/services/web-design-dominican-republic/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ennefrd.com/servicios/diseno-web-santo-domingo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ennefrd.com/en/services/web-design-dominican-republic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ennefrd.com/servicios/diseno-web-santo-domingo/"/>
+  </url>
+  <url>
+    <loc>https://ennefrd.com/servicios/automatizacion-whatsapp/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ennefrd.com/servicios/automatizacion-whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ennefrd.com/en/services/whatsapp-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ennefrd.com/servicios/automatizacion-whatsapp/"/>
+  </url>
+  <url>
+    <loc>https://ennefrd.com/en/services/whatsapp-automation/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ennefrd.com/servicios/automatizacion-whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ennefrd.com/en/services/whatsapp-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ennefrd.com/servicios/automatizacion-whatsapp/"/>
+  </url>
+  <url>
+    <loc>https://ennefrd.com/servicios/sistemas-a-la-medida/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ennefrd.com/servicios/sistemas-a-la-medida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ennefrd.com/en/services/custom-software/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ennefrd.com/servicios/sistemas-a-la-medida/"/>
+  </url>
+  <url>
+    <loc>https://ennefrd.com/en/services/custom-software/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ennefrd.com/servicios/sistemas-a-la-medida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ennefrd.com/en/services/custom-software/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ennefrd.com/servicios/sistemas-a-la-medida/"/>
+  </url>
+  <url>
+    <loc>https://ennefrd.com/privacidad.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ennefrd.com/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ennefrd.com/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ennefrd.com/privacidad.html"/>
+  </url>
+  <url>
+    <loc>https://ennefrd.com/en/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ennefrd.com/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ennefrd.com/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ennefrd.com/privacidad.html"/>
+  </url>
 </urlset>
